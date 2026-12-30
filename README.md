@@ -1,8 +1,6 @@
 <!-- Banner: ![Banner](assets/banner.png) -->
 
-# Hi, I’m Matilda!
-
-**Exploring where data, science, and art meet. I build worlds, some you can touch, some you can see from orbit.**
+### Hi, I’m Matilda!
 
 [Email](mailto:matildapaw@gmail.com) · [LinkedIn](https://www.linkedin.com/in/matilda-pawlega-973383220) | Design work: [Portfolio](https://anoaeyto.com/) · [Design inquiries](mailto:anoaeyto@gmail.com) · [Instagram](https://www.instagram.com/anoaeyto/)
 
