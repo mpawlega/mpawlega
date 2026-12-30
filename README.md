@@ -1,6 +1,6 @@
 <!-- Banner: ![Banner](assets/banner.png) -->
 
-### Hi, I’m Matilda!
+## Hi, I’m Matilda!
 
 [Email](mailto:matildapaw@gmail.com) · [LinkedIn](https://www.linkedin.com/in/matilda-pawlega-973383220) | Design work: [Portfolio](https://anoaeyto.com/) · [Design inquiries](mailto:anoaeyto@gmail.com) · [Instagram](https://www.instagram.com/anoaeyto/)
 
