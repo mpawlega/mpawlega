@@ -11,7 +11,6 @@ As a physics student, I gained hands-on experience with calibration, soldering, 
 Here on GitHub, you’ll find my remote sensing, Polyrhythmic Illuminations, and website design projects. My portfolio website features creative work spanning graphic and web design, 3D explorations, and technical art installations, with links under Contact below.
  
 <!-- Image: ![Featured work](assets/featured.png) -->
- <br clear="right">
 
 ## Tools
  
