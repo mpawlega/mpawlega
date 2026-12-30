@@ -2,13 +2,9 @@
 
 ## Hi, I’m Matilda!
 
-I hold a B.Sc. Honours in Physics and Astronomy (Co-op), with Distinction, from the University of Waterloo. My degree taught me to question how we measure the world, and art lets me turn those answers into things people can see, hear, and explore.
-
-My work spans satellite data analysis, photonics research, data dashboards, brand design, and interactive installations. Across these projects, I’ve moved between code, hardware, and visual storytelling, often alongside collaborators from other disciplines.
-
-I’m currently expanding my remote sensing visualizations with LiDAR point clouds while learning 3D scanning, Gaussian splatting, and automated data workflows. Away from the screen, I explore photography and textile work.
-
-<!-- Image: ![Featured work](assets/featured.png) -->
+I hold a B.Sc. Honours in Physics and Astronomy from the University of Waterloo. My path across science and creative practice has drawn me to the intersection of data, hardware, and visual storytelling, where careful measurement translates into engaging, accessible experiences. Curiosity keeps me learning, lately about infrared photography, environment design, Gaussian splatting, and 3D scanning.
+ 
+As a physics student, I gained hands-on experience with calibration, soldering, and microcontroller debugging through photonics research and prototyping, alongside building data workflows. Since then, I’ve explored remote sensing and deepened my understanding of data analysis methods. On the creative side, I build worlds through 3D rendering, sound, light, and visual identity, translating complex topics like galaxy formation into experiences and websites people can explore. Next, I hope to sharpen my skills in signal processing, data visualization, and hardware, and to bring technical data to life through interactive visuals.
 
 ## Tools
  
