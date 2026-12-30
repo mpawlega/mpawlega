@@ -1,6 +1,6 @@
 <!-- Banner: ![Banner](assets/banner.png) -->
 
-# Matilda Pawlega
+# Hi, I'm Matilda!
 
 **Exploring where data, science, and art meet. I build worlds, some you can touch, some you can see from orbit.**
 
