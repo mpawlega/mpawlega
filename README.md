@@ -2,7 +2,7 @@
 
 ## Hi, I’m Matilda!
  
-<img src="matilda_cv_image.jpg" alt="Matilda Pawlega" align="right" width="200">
+<img src="matilda_cv_image.jpg" alt="Matilda Pawlega" align="right" width="180">
  
 I hold a B.Sc. Honours in Physics and Astronomy from the University of Waterloo. My path across science and creative practice has drawn me to the intersection of data, hardware, and visual storytelling, where careful measurement translates into engaging, accessible experiences. Curiosity keeps me learning, lately about infrared photography, environment design, Gaussian splatting, and 3D scanning.
  
