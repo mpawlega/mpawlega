@@ -12,10 +12,10 @@ I’m currently expanding my remote sensing visualizations with LiDAR point clou
 
 ## Tools
  
-- **Programming:** Python (rasterio, GDAL, NumPy, pandas, SciPy, scikit-learn, Matplotlib, PIL), SQL, HTML/CSS, Git, VS Code, creative coding (p5.js, Three.js)
+- **Programming:** Python (rasterio, GDAL, NumPy, pandas, SciPy, scikit-learn, Matplotlib, PIL), SQL, HTML/CSS, Git, VS Code
 - **Data and remote sensing:** Google Earth Engine, Jupyter, Databricks, Microsoft Office Suite (Excel, VBA, Word, PowerPoint), Power Automate
 - **Hardware and fabrication:** Arduino, ESP8266, soldering, optical alignment, oscilloscopes, power meters, Fusion 360, 3D printing
-- **Design and 3D:** Blender, TouchDesigner, Figma, Adobe Creative Suite (Photoshop, Illustrator, After Effects, Premiere Pro)
+- **Design and 3D:** Blender, TouchDesigner, Figma, Adobe Creative Suite (Photoshop, Illustrator, After Effects, Premiere Pro), creative coding (p5.js, Three.js)
 - **Audiovisual:** Max/MSP, Pure Data, FastLED, projection mapping
 
 ## Contact
